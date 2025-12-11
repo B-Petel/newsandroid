@@ -8,7 +8,7 @@ A simple news application displaying articles from different source using [Lumen
 </p> 
 
 ## Architecture
-This App use a Clean Architecture with a Domain-Centric pattern
+This App use a Domain-Centric architecture with MVVM and Repository pattern.
 
 
 <p align="center">
