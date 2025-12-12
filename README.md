@@ -1,6 +1,18 @@
 <h1 align="center">News Android Application</h1>
 
-A simple news application displaying articles from different source using [LumenFeed API](https://lumenfeed.com/)
+
+
+<p align="center">
+	<img src="https://img.shields.io/badge/Kotlin-Android-green?style=for-the-badge"/>
+	<img src="https://img.shields.io/badge/Jetpack-Compose-blue?style=for-the-badge"/>
+	<img src="https://img.shields.io/badge/Retrofit-Android-green?style=for-the-badge"/>
+	<img src="https://img.shields.io/badge/DI-Koin-purple?style=for-the-badge"/>
+	<a href="https://lumenfeed.com/">
+    	<img src="https://img.shields.io/badge/API-Lumen Feed-orange?style=for-the-badge"/>
+  	</a>
+</p>
+
+<h3 align="center">A simple news application displaying articles from different source using LumenFeed API</h3>
 
 ## ScreenShot
 <p align="center">
